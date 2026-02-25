@@ -1,0 +1,9 @@
+2024-11-14 22:43:48,117 - INFO - Total packets captured: 64
+2024-11-14 22:43:52,130 - WARNING - IP 142.251.42.14 added to blacklist.
+2024-11-14 22:43:52,132 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / TCP 142.251.42.14:https > 192.168.0.101:60886 A Size: 66 bytes, Source IP: 142.251.42.14, Geolocation: New York, New York, United States, ISP: Google LLC, Reputation: Good
+2024-11-14 22:43:53,817 - WARNING - IP 192.168.0.109 added to blacklist.
+2024-11-14 22:43:53,820 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / UDP / mDNS Ans b'Android-4.local.' Size: 291 bytes, Source IP: 192.168.0.109, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 22:43:57,637 - INFO - IP 192.168.0.109 is already in the blacklist.
+2024-11-14 22:43:57,638 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / UDP / mDNS Ans b'Android-4.local.' Size: 291 bytes, Source IP: 192.168.0.109, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 22:43:58,328 - WARNING - IP 192.168.0.101 added to blacklist.
+2024-11-14 22:43:58,330 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / UDP / NBNSHeader / NBNSQueryRequest who has '\\LAPTOP-07UUT02Q' Size: 92 bytes, Source IP: 192.168.0.101, Geolocation: Geolocation lookup failed, Reputation: Suspicious

@@ -1,0 +1,12 @@
+2024-11-14 15:46:36,038 - INFO - Suspicious packet detected: Size: 1466 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 15:46:36,050 - INFO - Suspicious packet detected: Size: 1466 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 15:46:36,081 - INFO - Suspicious packet detected: Size: 1466 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 15:46:36,091 - INFO - Suspicious packet detected: Size: 1466 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 15:46:36,110 - INFO - Suspicious packet detected: Size: 1466 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 15:46:36,156 - INFO - Suspicious packet detected: Size: 1466 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 15:46:36,167 - INFO - Suspicious packet detected: Size: 1466 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 15:46:36,177 - INFO - Suspicious packet detected: Size: 1466 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 15:46:36,244 - INFO - Total packets captured: 51
+2024-11-14 15:46:40,223 - WARNING - Anomalous packet detected: Ether / IP / TCP 34.76.0.142:https > 192.168.0.101:53002 A Size: 66 bytes, Source IP: 34.76.0.142, Geolocation: Brussels, Brussels Capital, Belgium, ISP: Google LLC, Reputation: Good
+2024-11-14 15:46:40,912 - WARNING - Anomalous packet detected: Ether / IP / UDP / mDNS Qry b'_meshcop._udp.local.' Size: 79 bytes, Source IP: 192.168.0.100, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 15:46:41,571 - WARNING - Anomalous packet detected: Ether / IP / UDP 192.168.0.1:ssdp > 239.255.255.250:ssdp / Raw Size: 372 bytes, Source IP: 192.168.0.1, Geolocation: Geolocation lookup failed, Reputation: Suspicious

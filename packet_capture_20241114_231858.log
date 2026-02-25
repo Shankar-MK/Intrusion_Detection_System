@@ -1,0 +1,69 @@
+2024-11-14 23:18:58,460 - INFO - Suspicious packet detected: Size: 1514 bytes, TCP Flags: , Source IP: 52.168.117.174
+2024-11-14 23:18:58,471 - INFO - Suspicious packet detected: Size: 2974 bytes, TCP Flags: DF, Source IP: 52.168.117.174
+2024-11-14 23:18:58,493 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,503 - INFO - Suspicious packet detected: Size: 1494 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 23:18:58,505 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,512 - INFO - Suspicious packet detected: Size: 1494 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 23:18:58,514 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,524 - INFO - Suspicious packet detected: Size: 1494 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 23:18:58,524 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,535 - INFO - Suspicious packet detected: Size: 1470 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 23:18:58,536 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,546 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,622 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,633 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,722 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,731 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,742 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,793 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,820 - WARNING - Blacklisted packet detected from IP: 192.168.0.1
+2024-11-14 23:18:58,831 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,920 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:58,932 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,045 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,054 - INFO - Suspicious packet detected: Size: 1494 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 23:18:59,055 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,066 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,197 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,265 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,406 - WARNING - Blacklisted packet detected from IP: 192.168.0.109
+2024-11-14 23:18:59,477 - INFO - Suspicious packet detected: Size: 1514 bytes, TCP Flags: , Source IP: 20.189.173.2
+2024-11-14 23:18:59,487 - INFO - Suspicious packet detected: Size: 1514 bytes, TCP Flags: DF, Source IP: 20.189.173.2
+2024-11-14 23:18:59,497 - INFO - Suspicious packet detected: Size: 2974 bytes, TCP Flags: DF, Source IP: 20.189.173.2
+2024-11-14 23:18:59,518 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,528 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,538 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,548 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,556 - INFO - Suspicious packet detected: Size: 1494 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 23:18:59,557 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,567 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,724 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,733 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,925 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:18:59,934 - WARNING - Blacklisted packet detected from IP: 192.168.0.1
+2024-11-14 23:18:59,943 - WARNING - Blacklisted packet detected from IP: 192.168.0.1
+2024-11-14 23:19:00,170 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:01,641 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:01,963 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,010 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,624 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,634 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,642 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,653 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,793 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,932 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,940 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:02,954 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:03,017 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:03,409 - WARNING - Blacklisted packet detected from IP: 192.168.0.101
+2024-11-14 23:19:03,409 - INFO - Total packets captured: 87
+2024-11-14 23:19:06,126 - INFO - IP 192.168.0.101 is already in the blacklist.
+2024-11-14 23:19:06,127 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / UDP / DNS Qry b'mobile.events.data.microsoft.com.' Size: 92 bytes, Source IP: 192.168.0.101, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 23:19:07,758 - INFO - IP 192.168.0.1 is already in the blacklist.
+2024-11-14 23:19:07,758 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / UDP / DNS Ans b'mobile.events.data.trafficmanager.net.' Size: 212 bytes, Source IP: 192.168.0.1, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 23:19:08,429 - INFO - IP 192.168.0.1 is already in the blacklist.
+2024-11-14 23:19:08,430 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / UDP 192.168.0.1:20002 > 192.168.0.255:20002 / Raw Size: 353 bytes, Source IP: 192.168.0.1, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 23:19:10,076 - INFO - IP 192.168.0.101 is already in the blacklist.
+2024-11-14 23:19:10,077 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / TCP 192.168.0.101:62165 > 20.189.173.2:https A Size: 54 bytes, Source IP: 192.168.0.101, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 23:19:11,796 - WARNING - IP 117.18.232.200 added to blacklist.
+2024-11-14 23:19:11,797 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / TCP 117.18.232.200:https > 192.168.0.101:62150 A Size: 66 bytes, Source IP: 117.18.232.200, Geolocation: Jakarta, Jakarta, Indonesia, ISP: Edgecast Inc., Reputation: Good

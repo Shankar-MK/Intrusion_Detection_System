@@ -1,0 +1,21 @@
+2024-11-14 17:54:22,458 - INFO - Suspicious packet detected: Size: 1438 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 17:54:22,470 - INFO - Suspicious packet detected: Size: 1200 bytes, TCP Flags: DF, Source IP: 192.168.0.101
+2024-11-14 17:54:23,481 - INFO - Suspicious packet detected: Size: 2974 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,512 - INFO - Suspicious packet detected: Size: 5894 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,539 - INFO - Suspicious packet detected: Size: 2974 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,567 - INFO - Suspicious packet detected: Size: 7354 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,622 - INFO - Suspicious packet detected: Size: 2974 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,643 - INFO - Suspicious packet detected: Size: 1514 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,653 - INFO - Suspicious packet detected: Size: 1514 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,664 - INFO - Suspicious packet detected: Size: 1514 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,674 - INFO - Suspicious packet detected: Size: 1514 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,722 - INFO - Suspicious packet detected: Size: 5894 bytes, TCP Flags: DF, Source IP: 23.65.124.96
+2024-11-14 17:54:23,735 - INFO - Total packets captured: 72
+2024-11-14 17:54:26,901 - WARNING - IP 35.201.97.85 added to blacklist.
+2024-11-14 17:54:26,903 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / TCP 35.201.97.85:https > 192.168.0.101:55853 A Size: 66 bytes, Source IP: 35.201.97.85, Geolocation: Kansas City, Missouri, United States, ISP: Google LLC, Reputation: Good
+2024-11-14 17:54:27,533 - WARNING - IP 192.168.0.109 added to blacklist.
+2024-11-14 17:54:27,535 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / UDP / mDNS Ans b'Android-4.local.' Size: 291 bytes, Source IP: 192.168.0.109, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 17:54:28,244 - WARNING - IP 192.168.0.101 added to blacklist.
+2024-11-14 17:54:28,245 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / TCP 192.168.0.101:57067 > 51.116.253.168:https RA Size: 54 bytes, Source IP: 192.168.0.101, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 17:54:28,925 - INFO - IP 192.168.0.101 is already in the blacklist.
+2024-11-14 17:54:28,926 - WARNING - Anomalous packet detected and blacklisted: Ether / IP / UDP / NBNSHeader / NBNSQueryRequest who has '\\LAPTOP-07UUT02Q' Size: 92 bytes, Source IP: 192.168.0.101, Geolocation: Geolocation lookup failed, Reputation: Suspicious

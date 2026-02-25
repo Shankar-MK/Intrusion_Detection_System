@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Intrusion Detection System</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header>
+        <h1>Network Intrusion Detection System (IntruSense)</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#packet-capture">Packet Capture</a></li>
+            <li><a href="#blacklist">Blacklist</a></li>
+            <li><a href="#packet-analysis">Packet Analysis</a></li>
+        </ul>
+    </nav>
+
+    <section id="packet-capture">
+        <h2>Packet Capture</h2>
+        <p>Start capturing network packets and monitor suspicious activity.</p>
+        <button id="start-capture-btn" onclick="startPacketCapture()">Start Packet Capture</button>
+        <div id="capture-status">
+            <!-- Status of the capture (this will be updated dynamically) -->
+            <p id="status-text">Not Capturing</p>
+        </div>
+    </section>
+
+    <section id="blacklist">
+        <h2>Blacklisted IPs</h2>
+        <p>The following IPs have been blacklisted due to suspicious activity:</p>
+        <table id="blacklist-table">
+            <thead>
+                <tr>
+                    <th>IP Address</th>
+                    <th>Timestamp</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Blacklisted IPs will be listed here -->
+            </tbody>
+        </table>
+    </section>
+
+    <section id="packet-analysis">
+        <h2>Packet Analysis</h2>
+        <p>Analyze captured packets for anomalies and suspicious behavior.</p>
+        <button id="analyze-btn" onclick="analyzePackets()">Analyze Packets</button>
+        <div id="analysis-results">
+            <!-- Results of the analysis will be displayed here -->
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2024 Network Intrusion Detection System</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+2024-11-14 17:49:11,326 - INFO - Total packets captured: 96
+2024-11-14 17:49:14,183 - WARNING - Anomalous packet detected: Ether / IP / UDP / mDNS Ans b'Android-4.local.' Size: 291 bytes, Source IP: 192.168.0.109, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 17:49:14,825 - WARNING - Anomalous packet detected: Ether / IP / TCP 192.168.0.101:56974 > 192.168.0.1:ssdp S Size: 66 bytes, Source IP: 192.168.0.101, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 17:49:15,490 - WARNING - Anomalous packet detected: Ether / IP / TCP 192.168.0.1:ssdp > 192.168.0.101:56976 PA / Raw Size: 220 bytes, Source IP: 192.168.0.1, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 17:49:16,217 - WARNING - Anomalous packet detected: Ether / IP / TCP 192.168.0.1:ssdp > 192.168.0.101:56977 A Size: 54 bytes, Source IP: 192.168.0.1, Geolocation: Geolocation lookup failed, Reputation: Suspicious
+2024-11-14 17:49:16,933 - WARNING - Anomalous packet detected: Ether / IP / TCP 192.168.0.101:56978 > 192.168.0.1:ssdp S Size: 66 bytes, Source IP: 192.168.0.101, Geolocation: Geolocation lookup failed, Reputation: Suspicious
